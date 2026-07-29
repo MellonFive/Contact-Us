@@ -98,6 +98,8 @@ form .field[for="message"] > span {
 }
 
 form .field[for="message"] ~ textarea {
+  width: 100%;
+
   margin-top: 1rem;
 
   padding: 1rem;
