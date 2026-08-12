@@ -111,6 +111,7 @@ Este projeto faz parte de um desafio da plataforma Frontend Mentor.
 **MellonFive**
 
 * GitHub: [@MellonFive](https://github.com/MellonFive)
+* Instagram: [@mellonFiveDev](https://www.instagram.com/mellonfivedev?igsh=ZHRlM2hpYml0emc5)
 
 ---
 
